@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Analysis output
+analysis_*/
+frames/
+*.wav
+audio.wav
+transcript.json
+transcript.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Video files (don't commit large media)
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm

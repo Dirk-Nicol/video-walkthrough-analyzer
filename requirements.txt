@@ -1,0 +1,13 @@
+# Core (all required)
+yt-dlp>=2024.0.0        # YouTube/video downloading
+reportlab>=4.0           # PDF generation
+Pillow>=10.0             # Image handling for PDF
+
+# Transcription (install ONE of these)
+openai-whisper>=20231117  # OpenAI's Whisper - more accurate, slower
+# faster-whisper>=1.0.0   # Alternative - faster, uses less RAM
+
+# Note: ffmpeg must be installed separately
+# macOS:   brew install ffmpeg
+# Ubuntu:  sudo apt install ffmpeg
+# Windows: winget install ffmpeg
